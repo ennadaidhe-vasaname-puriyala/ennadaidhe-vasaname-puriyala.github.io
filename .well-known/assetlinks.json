@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.ennadaidhe_vasaname_puriyala.twa",
+    "sha256_cert_fingerprints": ["30:AF:03:33:54:E6:EE:72:4A:A6:8B:6C:8F:3B:72:70:85:6B:41:E1:9A:68:C6:C1:C8:59:D4:72:58:09:53:37"]
+  }
+}]
